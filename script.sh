@@ -9,7 +9,7 @@ fi
 
 echo "proceeding......"
 
-dnf install nginxsssss -y
+dnf install nginx -y
 
 if [ $? -ne 0 ]; then
 
@@ -20,7 +20,7 @@ else
 	echo "Nginx Installation is Success"
 fi
 
-dnf install mysqlsssss -y
+dnf install mysql -y
 
 if [ $? -ne 0 ]; then
 
