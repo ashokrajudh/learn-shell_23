@@ -14,7 +14,7 @@ COUNT=COUNT+1
 
 echo "value of count is:$COUNT"
 
-NAMES=("ASHOK","NANDINI","SUNITHA","NARAYANA RAJU");
+NAMES=("ASHOK" "NANDINI" "SUNITHA" "NARAYANA RAJU")
 
 echo "All names ${NAMES[@]}"
 echo "last name ${NAMES[1]}"
