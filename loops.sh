@@ -13,7 +13,7 @@ fi
 
 mkdir -p $logs_folder
 
-echo "Script Started Execution at $(date +%F %T)" &>> $logs_file
+echo "Script Started Execution at $(date +"%F %T")" &>> $logs_file
 
 validate() {
 	if [ $? -ne 0 ]; then
@@ -40,5 +40,5 @@ for package in $@; do
 
 done
 
-	echo "Script Ended Execution at $(date +%F %T)" &>> $logs_file
+	echo "Script Ended Execution at $(date +"%F %T")" &>> $logs_file
 
