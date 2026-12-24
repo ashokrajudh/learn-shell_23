@@ -37,7 +37,6 @@ for package in $@; do
 
 	fi
 
-	echo "Going To Install : ${package}"
 
 done
 
